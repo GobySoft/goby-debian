@@ -24,7 +24,7 @@ ifneq ($(DEB_BUILD_ARCH),$(DEB_TARGET_ARCH))
 else
 # only run unit tests and build documentation on x86_64
 ifeq ($(shell (dpkg-architecture -qDEB_BUILD_ARCH | egrep -q "amd64") && echo "yes"),yes)
-	CMAKE_EXTRA_FLAGS += -Dbuild_doc=ON
+	CMAKE_EXTRA_FLAGS += -Dbuild_doc=ON -Ddoc_mathjax_relpath=/usr/share/javascript/mathjax
 	RUN_TESTS = yes
 	# dist-packages rather than the interpreter's own purelib: on Debian and derivatives that is
 	# the versioned /usr/local path, which is not where a packaged pure Python module belongs
