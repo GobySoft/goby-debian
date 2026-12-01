@@ -132,7 +132,7 @@ Description: GUI Applications for the Goby Underwater Autonomy Project
   This package provides the Goby GUI applications, such as goby_liaison.
 
 Package: goby3-doc
-Depends: ${shlibs:Depends}, ${misc:Depends}
+Depends: ${shlibs:Depends}, ${misc:Depends}, libjs-mathjax
 Section: doc
 Architecture: all
 Description: Documentation for the Goby Underwater Autonomy Project
